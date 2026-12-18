@@ -8,6 +8,14 @@ Student data is private to each signed-in user. Answer keys are not exposed to o
 
 Testing used only the team's own application and test accounts: an admin-only Tool Tester, the Base44 security scan, and an ArgosX Pro verification scan with two signed-in test users (**96/100, no cross-user exposure found**). Free scans of public pages scored 95 (sample replay) and 98 (About). AI calls were disabled during scanning.
 
+## Reports
+
+- [ArgosX Pro verification report](docs/ArgosX-Pro-Verification-Report.pdf): 96/100, two signed-in test users, no cross-user exposure found
+- [ArgosX free scan, sample replay page](docs/ArgosX-Free-Scan-Sample-Replay.pdf): 95/100
+- [ArgosX free scan, About page](docs/ArgosX-Free-Scan-About.pdf): 98/100
+
+The score reflects the areas the scan tested; it does not mean the whole app is secure or bug-free.
+
 ## Findings in context
 
 | Finding | Category | Severity | Context |

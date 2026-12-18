@@ -40,7 +40,7 @@ The full step-by-step walkthrough, with all screenshots, is in the [user guide](
 
 ## Security and testing
 
-An independent ArgosX Pro scan with two signed-in test users scored the app **96/100** with **no cross-user data exposure**; free scans of the public pages scored 95 and 98. Findings and their context are in [SECURITY.md](SECURITY.md).
+An independent ArgosX Pro scan with two signed-in test users scored the app **96/100** with **no cross-user data exposure**; free scans of the public pages scored 95 and 98. Findings and their context are in [SECURITY.md](SECURITY.md), and the full report is here: [ArgosX Pro verification report (PDF)](docs/ArgosX-Pro-Verification-Report.pdf).
 
 ## Limitations
 
@@ -61,6 +61,7 @@ docs/USER_GUIDE.md     Development and usage guide
 docs/ARCHITECTURE.md   Agent, tools and data design
 docs/screenshots/      Numbered walkthrough screenshots
 docs/images/           Diagrams
+docs/ArgosX-*.pdf      Independent security scan reports
 ```
 
 ## Code and platform
