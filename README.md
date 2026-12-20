@@ -4,6 +4,8 @@ An AI agent that finds a student's knowledge gaps from their own course material
 
 **Live app:** https://learn-gap-check.base44.app
 **Sample replay (public, no AI used):** https://learn-gap-check.base44.app/sample-replay
+**Video presentation:** [Watch the full presentation on YouTube](https://youtu.be/5usvtvkBI0M)
+**FAQ:** [docs/FAQ.md](docs/FAQ.md)
 **Full guide:** [docs/USER_GUIDE.md](docs/USER_GUIDE.md) ([PDF](docs/Learning-Assessment-Agent-Development-and-Usage-Guide.pdf))
 
 ![Agent flow](docs/images/agent-flowchart.png)
@@ -59,6 +61,7 @@ ATTRIBUTION.md         Research citation and third-party credits
 LICENSE                MIT (documentation and original content)
 docs/USER_GUIDE.md     Development and usage guide
 docs/ARCHITECTURE.md   Agent, tools and data design
+docs/FAQ.md            Design, testing, safety and impact questions
 docs/screenshots/      Numbered walkthrough screenshots
 docs/images/           Diagrams
 docs/ArgosX-*.pdf      Independent security scan reports
